@@ -23,7 +23,7 @@
   <script src="portal.js"></script>
   <script src="navigation.js"></script>
   <main class="markdown-section" id="main" tabindex="-1">
-<details class="doc-toc"><summary>On this page</summary><ul><li><a href="#before-installation">Before installation</a></li><li><a href="#visual-c-redistributable-for-visual-studio-20152022">Visual C++ Redistributable for Visual Studio 2015~2022</a></li><li><a href="#mig-s2-driver-installation">MIG-S2 Driver Installation</a></li><li><a href="#mig-s3-driver-installation">MIG-S3 Driver Installation</a></li><li><a href="#mig-s6-driver-installation">MIG-S6 Driver Installation</a></li></ul></details>
+<details class="doc-toc"><summary>On this page</summary><ul><li><a href="#before-installation">Before installation</a></li><li><a href="#visual-c-redistributable-for-visual-studio-20152022">Visual C++ Redistributable for Visual Studio 2015~2022</a></li><li><a href="#mig-s2-driver-installation">MIG-S2 Driver Installation</a></li><li><a href="#mig-s3-driver-installation">MIG-S3 Driver Installation</a></li><li><a href="#mig-s6-driver-installation">MIG-S6 Driver Installation</a></li><li><a href="#board-id-configuration-mig-grabber-id">Board ID Configuration — MIG Grabber ID</a></li></ul></details>
 <h1 id="driver-installation">Driver Installation</h1>
 <p>Check the model label before selecting a package. See <a href="Downloads.html">Downloads</a> for the available package names and platform labels.</p>
 <blockquote>
@@ -54,6 +54,18 @@
 <h2 id="mig-s6-driver-installation">MIG-S6 Driver Installation</h2>
 <p><a href="https://cizentech-my.sharepoint.com/:u:/p/mason/IQAvZQfTaaUNTLHvePlmjaTjAd8dc5pLS7XSk_eVYMrhqNA?e=ijWFbp">Install the S6_Driver_Signed_win11_x64 package</a></p>
 <p><img src="media/297dd6bf502f2d5f1ab0f82cff60fd99.png" alt="MIG-S6 driver update and installation result"></p>
+<h2 id="board-id-configuration-mig-grabber-id">Board ID Configuration — MIG Grabber ID</h2>
+<p>Use <strong>MIG Grabber ID</strong> to change the selected board&#39;s ID. The serial number (<strong>SN</strong>) is read-only and is preserved when the board ID is changed.</p>
+<p><a href="https://cizentech-my.sharepoint.com/:u:/r/personal/mason_cizentech_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fmason%5Fcizentech%5Fcom%2FDocuments%2F%EC%99%B8%EB%B6%80%EA%B3%B5%EC%9C%A0%2FMIG%5FGrabber%5FID%2D%2Dv1%2D%2D20261216a%2Ezip&parent=%2Fpersonal%2Fmason%5Fcizentech%5Fcom%2FDocuments%2F%EC%99%B8%EB%B6%80%EA%B3%B5%EC%9C%A0&share=cQrR8gi4x9sEQKwZ6JvDaSxXEgUDHM4m0abkO%5FKdaw1aJKWc8Q">Download MIG Grabber ID — 20261216a (ZIP)</a></p>
+<ol>
+<li>Install the driver for your board, download and extract the ZIP, then open <strong>MIG Grabber ID</strong>.</li>
+<li>Select the board model in <strong>Device Type</strong> and click <strong>Refresh Devices</strong>.</li>
+<li>Select the target device in the list. Check <strong>Current ID</strong>, <strong>SN (Read-only)</strong> and <strong>Status</strong> to identify the correct board.</li>
+<li>Enter the desired <strong>New ID (0–255)</strong> and click <strong>Set Board ID</strong>. Only the selected device&#39;s ID is changed.</li>
+<li>Click <strong>Refresh Devices</strong> again and check the board&#39;s <strong>Current ID</strong> and status.</li>
+</ol>
+<p>The example below shows an S2 device. If your model is not available or the device cannot be read, contact <a href="Technical_Support.html">technical support</a> with the model, SN and displayed status.</p>
+<p><img src="media/mig-grabber-id.png" alt="MIG Grabber ID showing device selection, read-only serial number and New ID setting"></p>
 
     <hr><p>Need help? <a href="Troubleshooting.html">Troubleshooting</a> · <a href="Technical_Support.html">Contact technical support</a></p>
   </main>

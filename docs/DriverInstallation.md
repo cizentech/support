@@ -42,3 +42,19 @@ Install “[Visual C++ Redistributable for Visual Studio 2015\~2022](https://ciz
 [Install the S6_Driver_Signed_win11_x64 package](https://cizentech-my.sharepoint.com/:u:/p/mason/IQAvZQfTaaUNTLHvePlmjaTjAd8dc5pLS7XSk_eVYMrhqNA?e=ijWFbp)
 
 ![MIG-S6 driver update and installation result](media/297dd6bf502f2d5f1ab0f82cff60fd99.png)
+
+## Board ID Configuration — MIG Grabber ID
+
+Use **MIG Grabber ID** to change the selected board's ID. The serial number (**SN**) is read-only and is preserved when the board ID is changed.
+
+[Download MIG Grabber ID — 20261216a (ZIP)](https://cizentech-my.sharepoint.com/:u:/r/personal/mason_cizentech_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fmason%5Fcizentech%5Fcom%2FDocuments%2F%EC%99%B8%EB%B6%80%EA%B3%B5%EC%9C%A0%2FMIG%5FGrabber%5FID%2D%2Dv1%2D%2D20261216a%2Ezip&parent=%2Fpersonal%2Fmason%5Fcizentech%5Fcom%2FDocuments%2F%EC%99%B8%EB%B6%80%EA%B3%B5%EC%9C%A0&share=cQrR8gi4x9sEQKwZ6JvDaSxXEgUDHM4m0abkO%5FKdaw1aJKWc8Q)
+
+1. Install the driver for your board, download and extract the ZIP, then open **MIG Grabber ID**.
+2. Select the board model in **Device Type** and click **Refresh Devices**.
+3. Select the target device in the list. Check **Current ID**, **SN (Read-only)** and **Status** to identify the correct board.
+4. Enter the desired **New ID (0–255)** and click **Set Board ID**. Only the selected device's ID is changed.
+5. Click **Refresh Devices** again and check the board's **Current ID** and status.
+
+The example below shows an S2 device. If your model is not available or the device cannot be read, contact [technical support](Technical_Support.md) with the model, SN and displayed status.
+
+![MIG Grabber ID showing device selection, read-only serial number and New ID setting](media/mig-grabber-id.png)
