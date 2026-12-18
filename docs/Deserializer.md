@@ -1,8 +1,27 @@
 # Deserializer
 
-**Deserializer (DES) boards for the MIG frame grabbers.** They recover the GMSL / FPD-Link signal from the camera-side serializer (SER) back into MIPI-CSI-2.
+**Deserializer (DES) and camera input boards for the MIG frame grabbers.** Select the input board to match the camera interface and grabber model. GMSL / FPD-Link DES boards recover the camera-side serializer (SER) signal as MIPI CSI-2; other input boards are shown separately below.
 
-![회로, 전자 공학이(가) 표시된 사진 AI 생성 콘텐츠는 정확하지 않을 수 있습니다.](media/dceff974de842d5066b61f319174edd5.png)
+## Board Gallery
+
+Board photographs and 360° views are provided for visual identification. Confirm the board revision, camera interface and connector configuration when ordering or configuring a grabber.
+
+<div class="product-grid">
+  <article class="product-card"><div class="product-media"><img src="media/des-s2-ti954-max9296.png" alt="MIG-S2 TI954 / MAX9296 V2.1 board, component side" loading="lazy"></div><div class="product-info"><strong class="product-name">MIG-S2 · TI954 / MAX9296</strong><p>V2.1 · 82 × 70 mm</p><span>GMSL / FPD-Link input board</span><p><a href="models/des-s2-ti954-max9296.html" target="_blank" rel="noopener">Open 360° board view ↗</a></p></div></article>
+  <article class="product-card"><div class="product-media"><img src="media/des-s2-ti954-utp.png" alt="MIG-S2 TI954 UTP V1.0 board, component side" loading="lazy"></div><div class="product-info"><strong class="product-name">MIG-S2 · TI954 UTP</strong><p>V1.0 · 82 × 72 mm</p><span>FPD-Link input board</span><p><a href="models/des-s2-ti954-utp.html" target="_blank" rel="noopener">Open 360° board view ↗</a></p></div></article>
+  <article class="product-card"><div class="product-media"><img src="media/des-s6-max9296.png" alt="MIG-S6 MAX9296 V1.1 board, component side" loading="lazy"></div><div class="product-info"><strong class="product-name">MIG-S6 · MAX9296</strong><p>V1.1 · 109 × 92 mm</p><span>GMSL input board</span><p><a href="models/des-s6-max9296.html" target="_blank" rel="noopener">Open 360° board view ↗</a></p></div></article>
+  <article class="product-card"><div class="product-media"><img src="media/des-s2-va7044.png" alt="MIG-S2 VA7044 V1.1 board, component side" loading="lazy"></div><div class="product-info"><strong class="product-name">MIG-S2 · VA7044</strong><p>V1.1 · 85 × 72 mm</p><span>A-PHY input board</span><p><a href="models/des-s2-va7044.html" target="_blank" rel="noopener">Open 360° board view ↗</a></p></div></article>
+</div>
+
+### Related Input Board — TP2860
+
+The TP2860 board is listed separately from the SerDes boards to help identify the required camera input configuration.
+
+<div class="product-grid">
+  <article class="product-card"><div class="product-media"><img src="media/des-s2-tp2860.png" alt="MIG-S2 TP2860 V1.1 BNC input board, component side" loading="lazy"></div><div class="product-info"><strong class="product-name">MIG-S2 · TP2860</strong><p>V1.1 · 82 × 72 mm</p><span>BNC input board</span><p><a href="models/des-s2-tp2860.html" target="_blank" rel="noopener">Open 360° board view ↗</a></p></div></article>
+</div>
+
+In the viewer, drag to rotate, use the wheel to zoom, and select a preset for the front, back or connector side. The models are based on board photographs; some component shapes and positions are approximate. Use confirmed mechanical drawings for enclosure or mounting design.
 
 ## What is GMSL?
 
@@ -14,10 +33,11 @@ Link speeds by generation are **GMSL1 (up to ~3.12 Gbps)**, **GMSL2 (up to ~6 Gb
 
 ## Deserializers We Provide
 
--   **MAX9296A** — ADI (Maxim) GMSL2/GMSL1 dual-link deserializer. Shipped as the default DES board on the MIG frame grabbers.
+-   **MAX9296A** — ADI (Maxim) GMSL2/GMSL1 dual-link deserializer. Confirm the fitted DES board for your grabber configuration.
 -   **MAX96724** — ADI (Maxim) GMSL2/GMSL1 quad-link deserializer supporting up to 4-channel camera input.
 -   **DS90UB954** — TI FPD-Link III deserializer supporting up to 2-channel camera input.
 -   **DS90UB9702** — TI FPD-Link IV deserializer with backward-compatible FPD-Link III mode.
+-   **VA7044** — A-PHY input option shown in the board gallery. Contact us with the camera and grabber model to confirm the required configuration.
 
 ## Verified Combinations
 
@@ -44,4 +64,5 @@ Use the Grabber terminal to select which onboard deserializer is active:
 
 ## Resources
 
+-   [VA7044 / VA7000 family overview](https://www.valens.com/product-va7000/) — manufacturer reference for the A-PHY deserializer.
 -   [Ask about a combination](mailto:contact@cizentech.com) — contact@cizentech.com

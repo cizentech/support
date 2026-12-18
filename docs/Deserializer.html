@@ -5,11 +5,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Deserializer · CIZEN TECH</title>
-  <meta name="description" content="Deserializer (DES) boards for the MIG frame grabbers. They recover the GMSL / FPD-Link signal from the camera-side serializer (SER) back into MIPI-CSI-2.">
+  <meta name="description" content="Deserializer (DES) and camera input boards for the MIG frame grabbers. Select the input board to match the camera interface and grabber model. GMSL / FPD-Lin…">
   <link rel="canonical" href="https://cizentech.github.io/support/Deserializer.html">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Deserializer">
-  <meta property="og:description" content="Deserializer (DES) boards for the MIG frame grabbers. They recover the GMSL / FPD-Link signal from the camera-side serializer (SER) back into MIPI-CSI-2.">
+  <meta property="og:description" content="Deserializer (DES) and camera input boards for the MIG frame grabbers. Select the input board to match the camera interface and grabber model. GMSL / FPD-Lin…">
   <meta property="og:url" content="https://cizentech.github.io/support/Deserializer.html">
   <link rel="icon" type="image/png" sizes="32x32" href="img/cizentech-32x32.png">
   <link rel="stylesheet" href="doc.css">
@@ -23,20 +23,36 @@
   <script src="portal.js"></script>
   <script src="navigation.js"></script>
   <main class="markdown-section" id="main" tabindex="-1">
-<details class="doc-toc"><summary>On this page</summary><ul><li><a href="#what-is-gmsl">What is GMSL?</a></li><li><a href="#deserializers-we-provide">Deserializers We Provide</a></li><li><a href="#verified-combinations">Verified Combinations</a></li><li><a href="#selecting-the-deserializer">Selecting the Deserializer</a></li><li><a href="#resources">Resources</a></li></ul></details>
+<details class="doc-toc"><summary>On this page</summary><ul><li><a href="#board-gallery">Board Gallery</a></li><li><a href="#what-is-gmsl">What is GMSL?</a></li><li><a href="#deserializers-we-provide">Deserializers We Provide</a></li><li><a href="#verified-combinations">Verified Combinations</a></li><li><a href="#selecting-the-deserializer">Selecting the Deserializer</a></li><li><a href="#resources">Resources</a></li></ul></details>
 <h1 id="deserializer">Deserializer</h1>
-<p><strong>Deserializer (DES) boards for the MIG frame grabbers.</strong> They recover the GMSL / FPD-Link signal from the camera-side serializer (SER) back into MIPI-CSI-2.</p>
-<p><img src="media/dceff974de842d5066b61f319174edd5.png" alt="회로, 전자 공학이(가) 표시된 사진 AI 생성 콘텐츠는 정확하지 않을 수 있습니다."></p>
+<p><strong>Deserializer (DES) and camera input boards for the MIG frame grabbers.</strong> Select the input board to match the camera interface and grabber model. GMSL / FPD-Link DES boards recover the camera-side serializer (SER) signal as MIPI CSI-2; other input boards are shown separately below.</p>
+<h2 id="board-gallery">Board Gallery</h2>
+<p>Board photographs and 360° views are provided for visual identification. Confirm the board revision, camera interface and connector configuration when ordering or configuring a grabber.</p>
+<div class="product-grid">
+  <article class="product-card"><div class="product-media"><img src="media/des-s2-ti954-max9296.png" alt="MIG-S2 TI954 / MAX9296 V2.1 board, component side" loading="lazy"></div><div class="product-info"><strong class="product-name">MIG-S2 · TI954 / MAX9296</strong><p>V2.1 · 82 × 70 mm</p><span>GMSL / FPD-Link input board</span><p><a href="models/des-s2-ti954-max9296.html" target="_blank" rel="noopener">Open 360° board view ↗</a></p></div></article>
+  <article class="product-card"><div class="product-media"><img src="media/des-s2-ti954-utp.png" alt="MIG-S2 TI954 UTP V1.0 board, component side" loading="lazy"></div><div class="product-info"><strong class="product-name">MIG-S2 · TI954 UTP</strong><p>V1.0 · 82 × 72 mm</p><span>FPD-Link input board</span><p><a href="models/des-s2-ti954-utp.html" target="_blank" rel="noopener">Open 360° board view ↗</a></p></div></article>
+  <article class="product-card"><div class="product-media"><img src="media/des-s6-max9296.png" alt="MIG-S6 MAX9296 V1.1 board, component side" loading="lazy"></div><div class="product-info"><strong class="product-name">MIG-S6 · MAX9296</strong><p>V1.1 · 109 × 92 mm</p><span>GMSL input board</span><p><a href="models/des-s6-max9296.html" target="_blank" rel="noopener">Open 360° board view ↗</a></p></div></article>
+  <article class="product-card"><div class="product-media"><img src="media/des-s2-va7044.png" alt="MIG-S2 VA7044 V1.1 board, component side" loading="lazy"></div><div class="product-info"><strong class="product-name">MIG-S2 · VA7044</strong><p>V1.1 · 85 × 72 mm</p><span>A-PHY input board</span><p><a href="models/des-s2-va7044.html" target="_blank" rel="noopener">Open 360° board view ↗</a></p></div></article>
+</div>
+
+<h3 id="related-input-board-tp2860">Related Input Board — TP2860</h3>
+<p>The TP2860 board is listed separately from the SerDes boards to help identify the required camera input configuration.</p>
+<div class="product-grid">
+  <article class="product-card"><div class="product-media"><img src="media/des-s2-tp2860.png" alt="MIG-S2 TP2860 V1.1 BNC input board, component side" loading="lazy"></div><div class="product-info"><strong class="product-name">MIG-S2 · TP2860</strong><p>V1.1 · 82 × 72 mm</p><span>BNC input board</span><p><a href="models/des-s2-tp2860.html" target="_blank" rel="noopener">Open 360° board view ↗</a></p></div></article>
+</div>
+
+<p>In the viewer, drag to rotate, use the wheel to zoom, and select a preset for the front, back or connector side. The models are based on board photographs; some component shapes and positions are approximate. Use confirmed mechanical drawings for enclosure or mounting design.</p>
 <h2 id="what-is-gmsl">What is GMSL?</h2>
 <p><strong>GMSL (Gigabit Multimedia Serial Link)</strong> is an automotive SerDes (Serializer/Deserializer) technology. A camera-side <strong>serializer (SER)</strong> serializes video, control, and power into one signal carried over a <strong>single coax or STP cable</strong>, and a grabber-side <strong>deserializer (DES)</strong> recovers it back into MIPI-CSI-2 video.</p>
 <p>Its control channel is bidirectional, so sensor, SER, and DES registers are configured over I2C on the same cable, and PoC (Power over Coax) even feeds power to the camera. A single cable reaches roughly 15 m, making it well suited to vehicle harnesses.</p>
 <p>Link speeds by generation are <strong>GMSL1 (up to ~3.12 Gbps)</strong>, <strong>GMSL2 (up to ~6 Gbps)</strong>, and <strong>GMSL3 (up to ~12 Gbps)</strong>, with newer DES parts offering backward-compatible modes. TI&#39;s <strong>FPD-Link III / IV</strong> is the equivalent alternative SerDes family.</p>
 <h2 id="deserializers-we-provide">Deserializers We Provide</h2>
 <ul>
-<li><strong>MAX9296A</strong> — ADI (Maxim) GMSL2/GMSL1 dual-link deserializer. Shipped as the default DES board on the MIG frame grabbers.</li>
+<li><strong>MAX9296A</strong> — ADI (Maxim) GMSL2/GMSL1 dual-link deserializer. Confirm the fitted DES board for your grabber configuration.</li>
 <li><strong>MAX96724</strong> — ADI (Maxim) GMSL2/GMSL1 quad-link deserializer supporting up to 4-channel camera input.</li>
 <li><strong>DS90UB954</strong> — TI FPD-Link III deserializer supporting up to 2-channel camera input.</li>
 <li><strong>DS90UB9702</strong> — TI FPD-Link IV deserializer with backward-compatible FPD-Link III mode.</li>
+<li><strong>VA7044</strong> — A-PHY input option shown in the board gallery. Contact us with the camera and grabber model to confirm the required configuration.</li>
 </ul>
 <h2 id="verified-combinations">Verified Combinations</h2>
 <table>
@@ -114,6 +130,7 @@
 </ul>
 <h2 id="resources">Resources</h2>
 <ul>
+<li><a href="https://www.valens.com/product-va7000/">VA7044 / VA7000 family overview</a> — manufacturer reference for the A-PHY deserializer.</li>
 <li><a href="mailto:contact@cizentech.com">Ask about a combination</a> — <a href="mailto:contact@cizentech.com">contact@cizentech.com</a></li>
 </ul>
 
