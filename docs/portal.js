@@ -13,6 +13,7 @@
   apply(theme || (preference.matches ? 'dark' : 'light'));
   let imageDialog;
   const openImage = image => {
+    if (!image || image.hasAttribute('data-no-zoom') || image.closest('.product-media')) return;
     if (!imageDialog) {
       imageDialog = document.createElement('dialog');
       imageDialog.className = 'image-viewer';
@@ -61,7 +62,7 @@
     document.querySelectorAll('.markdown-section img').forEach(img => {
       // Product photos are composed on themed surfaces; reference screenshots
       // retain their original pixels and can be inspected in a modal dialog.
-      if (img.closest('.product-media, .image-preview, a, button')) return;
+      if (img.hasAttribute('data-no-zoom') || img.closest('.product-media, .image-preview, a, button')) return;
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'image-preview';
