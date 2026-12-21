@@ -103,4 +103,4 @@ See the [MIG Grabber SDK](MIG_Grabber_SDK.md) page for API usage.
 
 contact@cizentech.com
 
-http://cizentech.com/
+https://www.cizentech.com/

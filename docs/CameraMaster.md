@@ -289,7 +289,7 @@ Install “[Visual C++ Redistributable for Visual Studio 2015\~2022](https://ciz
 
 sw@cizentech.com
 
-http://cizentech.com/
+https://www.cizentech.com/
 
 Disclaimer and Copyright Notice
 
