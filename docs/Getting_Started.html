@@ -5,11 +5,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>First connection · CIZEN TECH</title>
-  <meta name="description" content="Connect a MIG frame grabber, check the image in CameraMaster, then integrate the SDK when the setup is working.">
+  <meta name="description" content="On Apple silicon Macs running macOS 13 or later, use the [macOS SDK setup for MIG-S2 and MIG-S3](macOS.md).">
   <link rel="canonical" href="https://cizentech.github.io/support/Getting_Started.html">
   <meta property="og:type" content="article">
   <meta property="og:title" content="First connection">
-  <meta property="og:description" content="Connect a MIG frame grabber, check the image in CameraMaster, then integrate the SDK when the setup is working.">
+  <meta property="og:description" content="On Apple silicon Macs running macOS 13 or later, use the [macOS SDK setup for MIG-S2 and MIG-S3](macOS.md).">
   <meta property="og:url" content="https://cizentech.github.io/support/Getting_Started.html">
   <link rel="icon" type="image/png" sizes="32x32" href="img/cizentech-32x32.png">
   <link rel="stylesheet" href="doc.css">
@@ -25,11 +25,12 @@
   <main class="markdown-section" id="main" tabindex="-1">
 <details class="doc-toc"><summary>On this page</summary><ul><li><a href="#_1-identify-your-hardware">1. Identify your hardware</a></li><li><a href="#_2-prepare-the-software">2. Prepare the software</a></li><li><a href="#_3-confirm-the-connection">3. Confirm the connection</a></li><li><a href="#_4-load-the-matching-configuration">4. Load the matching configuration</a></li><li><a href="#_5-check-an-image-then-integrate">5. Check an image, then integrate</a></li></ul></details>
 <h1 id="first-connection">First connection</h1>
-<p>Connect a MIG frame grabber, check the image in CameraMaster, then integrate the SDK when the setup is working.</p>
+<p>On Apple silicon Macs running macOS 13 or later, use the <a href="macOS.html">macOS SDK setup for MIG-S2 and MIG-S3</a>.</p>
+<p>On Windows, follow the steps below to connect a MIG frame grabber, check the image in CameraMaster, and integrate the SDK.</p>
 <h2 id="_1-identify-your-hardware">1. Identify your hardware</h2>
 <p>Record the MIG model and revision printed on the board. Check the <a href="FrameGrabber.html">frame grabber specifications</a> and <a href="Deserializer.html">deserializer guide</a> against your camera interface and configuration.</p>
 <h2 id="_2-prepare-the-software">2. Prepare the software</h2>
-<p>Use <a href="Downloads.html">Downloads</a> to find the driver and CameraMaster installation guide. Follow the <a href="DriverInstallation.html">driver installation steps</a> for your model. MIG-S3 instructions require confirmation from support.</p>
+<p>Use <a href="Downloads.html">Downloads</a> to find the driver and CameraMaster installation guide. Follow the <a href="DriverInstallation.html">driver installation steps</a> for your model. Contact <a href="Technical_Support.html">technical support</a> for MIG-S3 Windows installation instructions.</p>
 <p>For Linux, start with <a href="Linux_ROS2.html">Linux &amp; ROS2</a>. For a Jetson setup, see <a href="NVIDIA_Jetson_platform.html">NVIDIA Jetson</a>. Do not apply the Windows installation procedure to these platforms.</p>
 <h2 id="_3-confirm-the-connection">3. Confirm the connection</h2>
 <p>Check Device Manager for driver warnings, then launch CameraMaster and check the grabber connection status. If the board is not detected, use <a href="Troubleshooting.html">Troubleshooting</a> before changing the camera configuration.</p>

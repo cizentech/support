@@ -1,6 +1,8 @@
 # First connection
 
-Connect a MIG frame grabber, check the image in CameraMaster, then integrate the SDK when the setup is working.
+On Apple silicon Macs running macOS 13 or later, use the [macOS SDK setup for MIG-S2 and MIG-S3](macOS.md).
+
+On Windows, follow the steps below to connect a MIG frame grabber, check the image in CameraMaster, and integrate the SDK.
 
 ## 1. Identify your hardware
 
@@ -8,7 +10,7 @@ Record the MIG model and revision printed on the board. Check the [frame grabber
 
 ## 2. Prepare the software
 
-Use [Downloads](Downloads.md) to find the driver and CameraMaster installation guide. Follow the [driver installation steps](DriverInstallation.md) for your model. MIG-S3 instructions require confirmation from support.
+Use [Downloads](Downloads.md) to find the driver and CameraMaster installation guide. Follow the [driver installation steps](DriverInstallation.md) for your model. Contact [technical support](Technical_Support.md) for MIG-S3 Windows installation instructions.
 
 For Linux, start with [Linux & ROS2](Linux_ROS2.md). For a Jetson setup, see [NVIDIA Jetson](NVIDIA_Jetson_platform.md). Do not apply the Windows installation procedure to these platforms.
 

@@ -2,9 +2,11 @@
 
 Check the model label before selecting a package. See [Downloads](Downloads.md) for the available package names and platform labels.
 
-> Package names below identify Windows 10 x64 (S2) and Windows 11 x64 (S6). Compatibility with other operating systems or board revisions must be confirmed with support.
+For MIG-S2 and MIG-S3 on Apple silicon Macs, see [macOS SDK setup](macOS.md).
 
 ## Before installation
+
+The Windows packages below target Windows 10 x64 for MIG-S2 and Windows 11 x64 for MIG-S6. Confirm compatibility with support for other Windows versions or board revisions.
 
 1. Record your board model, hardware revision and Windows version/architecture.
 2. Install the required Visual C++ runtime, then follow the instructions for your model.
@@ -35,7 +37,7 @@ Install “[Visual C++ Redistributable for Visual Studio 2015\~2022](https://ciz
 
 ## MIG-S3 Driver Installation
 
-> The MIG-S3 installation package and verified steps are not yet published here. Contact [technical support](Technical_Support.md) with the board revision and OS details to obtain the appropriate instructions. Do not substitute the S2 or S6 package without confirmation.
+For Windows installation instructions, contact [technical support](Technical_Support.md) with the MIG-S3 board revision and Windows version. Do not substitute the S2 or S6 package without confirmation.
 
 ## MIG-S6 Driver Installation
 

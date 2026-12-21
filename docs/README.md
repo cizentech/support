@@ -49,7 +49,13 @@
   <a class="cz-card" href="#/DriverInstallation">
     <div class="cz-card-tag">Setup</div>
     <div class="cz-card-title">Driver Installation</div>
-    <div class="cz-card-desc">MIG-S2 and S6 driver packages, installation checks, and MIG-S3 support guidance.</div>
+    <div class="cz-card-desc">Windows driver packages, installation checks, and model-specific support.</div>
+  </a>
+
+  <a class="cz-card" href="#/macOS">
+    <div class="cz-card-tag">Platform</div>
+    <div class="cz-card-title">macOS</div>
+    <div class="cz-card-desc">USB SDK setup for MIG-S2 and MIG-S3 on Apple silicon Macs running macOS 13 or later.</div>
   </a>
 
   <a class="cz-card" href="#/CameraMasterFramework">
@@ -91,6 +97,10 @@
 </div>
 
 ## Quick start
+
+For MIG-S2 or MIG-S3 on Apple silicon (macOS 13 or later), see the [macOS SDK setup](macOS.md).
+
+### Windows setup
 
 <div class="cz-steps">
 

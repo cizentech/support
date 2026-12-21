@@ -20,7 +20,7 @@ A compact, highly compatible MIPI-interface image capture card for automotive ca
 The MIG-S2 / MIG-S2 Pro is a compact, highly compatible, and reliable MIPI-interface image capture card designed for automotive camera module systems. With a streamlined design and ease of use, it supports image acquisition for most modules on the market. Its scalability and stable testing environment make it ideal for AI/ADAS algorithm development post-camera activation and for in-line camera image-quality testing.
 
 -   **Activation Experience** — 500+ modules
--   **Broad System Compatibility** — Windows & Linux
+-   **Broad System Compatibility** — Windows and Linux, plus [macOS SDK support for MIG-S2 and MIG-S3](macOS.md) on Apple silicon (macOS 13 or later)
 -   **High-Speed Data Transfer** — USB 3.2 Gen 1 (5 Gbps), USB 3.2 Gen 2 (10 Gbps), Thunderbolt 3 (40 Gbps)
 -   **Wide Power Range** — 1–20 V module power supply
 -   **Deserializer Compatibility** — Supports ADI / TI / ROHM / SONY deserializer boards
@@ -43,6 +43,7 @@ The MIG-S2 / MIG-S2 Pro is a compact, highly compatible, and reliable MIPI-inter
 -   MIPI interface
 -   USB 3.0 interface
 -   Maximum transfer speed: 5 Gbps
+-   [macOS SDK](macOS.md) for Apple silicon (macOS 13 or later)
 -   Supports GMSL, FPD-Link and other SerDes interfaces
 -   MAX9296A deserializer board included, FPD-Link III selectable
 
@@ -59,6 +60,7 @@ The MIG-S2 / MIG-S2 Pro is a compact, highly compatible, and reliable MIPI-inter
 -   MIPI interface
 -   USB 3.2 Gen 2 Type-C interface
 -   Maximum transfer speed: 10 Gbps
+-   [macOS SDK](macOS.md) for Apple silicon (macOS 13 or later)
 -   Supports GMSL, FPD-Link and other SerDes interfaces
 -   Compact design: 107 × 86 × 49 mm
 
