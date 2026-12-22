@@ -4,7 +4,7 @@
 
 A compact, highly compatible MIPI-interface image capture card for automotive camera module systems. It supports GMSL / FPD-Link / Clockless Link / MIPI and is designed for AI/ADAS algorithm development after camera activation and for in-line camera image-quality testing.
 
-[Download MIG Series Catalog (English PDF · 2026-12-18 · Rev.2)](https://cizentech-my.sharepoint.com/:b:/r/personal/mason_cizentech_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fmason%5Fcizentech%5Fcom%2FDocuments%2F%EC%99%B8%EB%B6%80%EA%B3%B5%EC%9C%A0%2F%28CIZENTECH%29%20MIG%20Series%20Frame%20Grabber%2D20261218%2DENG%2DRev2%2Epdf&parent=%2Fpersonal%2Fmason%5Fcizentech%5Fcom%2FDocuments%2F%EC%99%B8%EB%B6%80%EA%B3%B5%EC%9C%A0&share=cQpAOy%2DjXTM1TZrxGeBDHpTOEgUDqsXJShWkMb4lYPCUCjROxQ)
+[Download MIG Series Catalog](https://cizentech-my.sharepoint.com/:b:/r/personal/mason_cizentech_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fmason%5Fcizentech%5Fcom%2FDocuments%2F%EC%99%B8%EB%B6%80%EA%B3%B5%EC%9C%A0%2F%28CIZENTECH%29%20MIG%20Series%20Frame%20Grabber%2D20261218%2DENG%2DRev2%281%29%2Epdf&parent=%2Fpersonal%2Fmason%5Fcizentech%5Fcom%2FDocuments%2F%EC%99%B8%EB%B6%80%EA%B3%B5%EC%9C%A0&share=cQrv0lT5nynZSKoHhKu8bsrJEgUDNhmAAQYdoFKqU5Vg6acYUw)
 
 >   Pairs with the [CameraMaster](CameraMaster.md) software for module bring-up, configuration, and live capture.
 
