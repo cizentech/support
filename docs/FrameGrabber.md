@@ -23,8 +23,8 @@ The MIG-S2 / MIG-S2 Pro is a compact, highly compatible, and reliable MIPI-inter
 -   **Broad System Compatibility** — Windows and Linux, plus [macOS SDK support for MIG-S2 and MIG-S3](macOS.md) on Apple silicon (macOS 13 or later)
 -   **High-Speed Data Transfer** — USB 3.2 Gen 1 (5 Gbps), USB 3.2 Gen 2 (10 Gbps), Thunderbolt 3 (40 Gbps)
 -   **Wide Power Range** — 1–20 V module power supply
--   **Deserializer Compatibility** — Supports ADI / TI / ROHM / SONY deserializer boards
--   **HDMI Display** — 2K@60 / 4K@30 output (MIG-S2 Pro only)
+-   **Deserializer Compatibility** — Supports GMSL / A-PHY / FPD-Link deserializer boards
+-   **HDMI Display** — MIG-S2 Pro: 2K@60p; MIG-S3: 4K@30p
 
 ## 2. Key Features
 
@@ -53,13 +53,14 @@ The MIG-S2 / MIG-S2 Pro is a compact, highly compatible, and reliable MIPI-inter
 -   USB 3.0 interface
 -   Supports GMSL, FPD-Link and other SerDes interfaces
 -   MAX9296A deserializer board included, FPD-Link III selectable
--   Supports HDMI video output
+-   Supports HDMI video output: 2K@60p
 
 ### MIG-S3
 
 -   MIPI interface
 -   USB 3.2 Gen 2 Type-C interface
 -   Maximum transfer speed: 10 Gbps
+-   Supports HDMI video output: 4K@30p
 -   [macOS SDK](macOS.md) for Apple silicon (macOS 13 or later)
 -   Supports GMSL, FPD-Link and other SerDes interfaces
 -   Compact design: 107 × 86 × 49 mm
@@ -83,7 +84,7 @@ The MIG-S2 / MIG-S2 Pro is a compact, highly compatible, and reliable MIPI-inter
 | **DPS**                    | 2CH, 1–20 V forcing voltage, 0–2 A current measurement | 2CH, 1–20 V forcing voltage, 0–2 A current measurement | 2CH, 1–20 V forcing voltage, 0–2 A current measurement | 4CH, 1–20 V forcing voltage, 0–2 A current measurement  |
 | **Supported Ser/Des**      | GMSL1, GMSL2/1, GMSL3/2, FPD-Link III                  | GMSL1, GMSL2/1, GMSL3/2, FPD-Link III                  | GMSL1, GMSL2/1, GMSL3/2, FPD-Link III / IV             | GMSL1, GMSL2/1, GMSL3/2, FPD-Link III                   |
 | **Input Interface**        | 2× FAKRA connection                                    | 2× FAKRA connection                                    | FAKRA Z connector                                      | 4× FAKRA connection                                     |
-| **Output Interface**       | USB 3.0 Type-B connector (max. transfer speed 5 Gbps)  | USB 3.0 Type-B connector; HDMI video output 2K@60, 4K@30| USB 3.2 Gen 2 Type-C connector (max. 10 Gbps)          | Thunderbolt 3, C-Type (max. 40 Gbps, effective 22 Gbps) |
+| **Output Interface**       | USB 3.0 Type-B connector (max. transfer speed 5 Gbps)  | USB 3.0 Type-B connector; HDMI video output 2K@60p | USB 3.2 Gen 2 Type-C connector (max. 10 Gbps); HDMI video output 4K@30p | Thunderbolt 3, C-Type (max. 40 Gbps, effective 22 Gbps) |
 | **Power In**               | 12 V / 5 A DC adaptor                                  | 12 V / 5 A DC adaptor                                  | 12 V / 5 A DC adaptor                                  | 12 V / 5 A DC adaptor                                   |
 
 >   *All specifications are typical values and subject to change without notice.*
