@@ -24,7 +24,7 @@ The MIG-S2 / MIG-S2 Pro is a compact, highly compatible, and reliable MIPI-inter
 -   **High-Speed Data Transfer** — USB 3.2 Gen 1 (5 Gbps), USB 3.2 Gen 2 (10 Gbps), Thunderbolt 3 (40 Gbps)
 -   **Wide Power Range** — 1–20 V module power supply
 -   **Deserializer Compatibility** — Supports GMSL / A-PHY / FPD-Link deserializer boards
--   **HDMI Display** — MIG-S2 Pro: 2K@60p; MIG-S3: 4K@30p
+-   **HDMI Display** — MIG-S2 Pro: 2K@60p , MIG-S3: 4K@30p
 
 ## 2. Key Features
 
