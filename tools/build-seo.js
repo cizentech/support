@@ -117,7 +117,8 @@ ${bodyHtml}
 // --- build pages -----------------------------------------------------------
 
 const mdFiles = fs.readdirSync(DOCS)
-  .filter((f) => f.endsWith('.md') && !EXCLUDE.has(f));
+  .filter((f) => f.endsWith('.md') && !EXCLUDE.has(f))
+  .sort(); // Keep generated sitemap order identical on Windows and Linux.
 
 // Omit filesystem mtimes: a fresh clone changes them without changing content.
 const urls = [{ loc: BASE }];
